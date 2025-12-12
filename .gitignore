@@ -1,0 +1,46 @@
+# 환경 변수
+.env
+.env.local
+.env.*.local
+
+# 종속성
+node_modules/
+dist/
+build/
+
+# 로그
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# 에디터
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 테스트
+coverage/
+
+# 빌드 아티팩트
+*.tsbuildinfo
+
+# IDE
+*.iml
+
+# OS
+Thumbs.db
+.directory
+
+# 캐시
+.eslintcache
+.parcel-cache
+.next
+out
+
+# misc
+.cache/
+*.pem

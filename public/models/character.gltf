@@ -1,0 +1,59 @@
+{
+  "asset": {
+    "version": "2.0"
+  },
+  "scene": 0,
+  "scenes": [{"nodes": [0]}],
+  "nodes": [{"name": "Cube", "mesh": 0}],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {"POSITION": 0, "NORMAL": 1},
+          "indices": 2,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.8, 0.2, 0.2, 1.0]
+      }
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3",
+      "max": [1.0, 1.0, 1.0],
+      "min": [-1.0, 0.0, -1.0]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5125,
+      "count": 36,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {"buffer": 0, "byteOffset": 0, "byteLength": 288},
+    {"buffer": 0, "byteOffset": 288, "byteLength": 288},
+    {"buffer": 0, "byteOffset": 576, "byteLength": 144}
+  ],
+  "buffers": [
+    {
+      "byteLength": 720,
+      "uri": "data:application/octet-stream;base64,AAAAv78AAAC/AAAAv78AAAC/AACAPwAAgD8AAAAvvwAAgL8AAAAvvwAAgL8AAIBAAACAQQAAgL8AAAC/AACAPwAAgL8AAAC/AACAPwAAgL8AAAC/AAAAAAAAAD+AAAA/AAAAP78AAAA/AAAAP78AAAA/AACAPwAAgD8AAIBAAACAQQAAgD8AAAA/AACAPwAAgD8AAIBAAACAQQAAgD8AAAA/AACAPwAAgD8AAAA/AAABAAQABQAEAAIABAAHAAgACQAIAAYACAAsAC0ALAApACwAKgAsAAAACQAIAAsACQAOAA8ADgAMAA8AFgAXABYAEwAXABQAFwAbABgAGwAZABgAIAAdAB8AAAABAAIAAQADAAA="
+    }
+  ]
+}
